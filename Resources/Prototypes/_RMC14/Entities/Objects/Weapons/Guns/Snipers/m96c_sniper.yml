@@ -22,7 +22,6 @@
   - type: TargetingLaser
     laserState: laser_beam_intense
     targetingLaserType: Intense
-  - type: RMCFocusedShooting
   - type: Clothing
     sprite: _RMC14/Objects/Weapons/Guns/Snipers/m96s/snow.rsi
   - type: Tag
