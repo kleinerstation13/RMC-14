@@ -19,6 +19,10 @@
       offset: 0.715, 0.025
   - type: Item
     size: Large
+  - type: TargetingLaser
+    laserState: laser_beam_intense
+    targetingLaserType: Intense
+  - type: RMCFocusedShooting
   - type: Clothing
     sprite: _RMC14/Objects/Weapons/Guns/Snipers/m96s/snow.rsi
   - type: Tag
@@ -170,8 +174,6 @@
     - range: 4
       falloff: 10
       buildup: true
-  - type: AimedShotEffect
-    extraHits: 2
   - type: ProjectileCoverInteraction
     ignoreCover: true
 
